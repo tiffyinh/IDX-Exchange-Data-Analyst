@@ -20,6 +20,7 @@ This project collects, cleans, enriches, and analyzes California MLS data for ac
 |-- crmls_listed.py                 # Download monthly active/listing data
 |-- crmls_sold.py                   # Download monthly closed/sold data
 |-- eda.ipynb                       # Exploratory data analysis
+|-- Orange_County_Market_Report.pdf # Market intelligence report
 |-- data/
 |   |-- raw/                        # Monthly source CSV files and school district GeoJSON
 |   |-- processed/                  # Cleaned, merged, engineered, and outlier-flagged datasets
